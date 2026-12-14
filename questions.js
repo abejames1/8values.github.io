@@ -2,7 +2,7 @@ questions = [
     {
         "question": "Oppression by corporations is more of a concern than oppression by governments.",
         "effect": {
-            "econ": 10,
+            "econ": 0,
             "dipl": 0,
             "govt": -5,
             "scty": 0
@@ -20,7 +20,7 @@ questions = [
     {
         "question": "The freer the markets, the freer the people.",
         "effect": {
-            "econ": -10,
+            "econ": -15,
             "dipl": 0,
             "govt": 0,
             "scty": 0
@@ -29,7 +29,7 @@ questions = [
     {
         "question": "It is better to maintain a balanced budget than to ensure welfare for all citizens.",
         "effect": {
-            "econ": -10,
+            "econ": -15,
             "dipl": 0,
             "govt": 0,
             "scty": 0
@@ -146,7 +146,7 @@ questions = [
     {
         "question": "Military action by our nation is often necessary to protect it.",
         "effect": {
-            "econ": 0,
+            "econ": -5,
             "dipl": -10,
             "govt": -10,
             "scty": 0
@@ -155,7 +155,7 @@ questions = [
     {
         "question": "I support regional unions, such as the European Union.",
         "effect": {
-            "econ": -5,
+            "econ": 0,
             "dipl": 10,
             "govt": 10,
             "scty": 5
